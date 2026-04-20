@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - Brain Boost</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #3d3663;
+    }
+
+    .container {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+        width: 90%;
+        max-width: 900px;
+    }
+
+    .logo img {
+        width: 200px;
+        border-radius: 5px;
+    }
+
+ .login-btn {
+    display: inline-block;
+    background-color: #2fa866;
+    color: white;
+    padding: 12px 40px;
+    font-size: 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    text-align: center;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #269456;
+}   .login-box {
+        color: white;
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .login-box h1 {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .login-box p {
+        text-align: center;
+        margin-bottom: 25px;
+        color: #ddd;
+    }
+
+    .input-group {
+        display: flex;
+        align-items: center;
+        background: #ddd;
+        margin-bottom: 15px;
+        padding: 10px;
+        border-radius: 3px;
+    }
+
+    .input-group span {
+        margin-right: 10px;
+        font-size: 18px;
+    }
+
+    .input-group input {
+        border: none;
+        outline: none;
+        width: 100%;
+        background: transparent;
+        font-size: 16px;
+    }
+
+    .btn {
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .btn button {
+        background-color: #2fa866;
+        border: none;
+        color: white;
+        padding: 12px 40px;
+        font-size: 18px;
+        border-radius: 25px;
+        cursor: pointer;
+        width: 100%;
+        transition: 0.3s;
+    }
+
+    .btn button:hover {
+        background-color: #269456;
+    }
+
+    .links {
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .links a {
+        text-decoration: none;
+        color: #6fd3ff;
+    }
+
+    .links .signup {
+        color: #ff5c5c;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .container {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .logo img {
+            width: 150px;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <div class="logo">
+        <!-- Replace with your image -->
+        <img src="brainboost.jpg" alt="Brain Boost Logo">
+    </div>
+
+    <div class="login-box">
+        <h1>Welcome Back!!</h1>
+        <p>Login to continue Learning</p>
+
+        <div class="input-group">
+            <span>📧</span>
+            <input type="email" placeholder="Email Address">
+        </div>
+
+        <div class="input-group">
+            <span>🔒</span>
+            <input type="password" placeholder="Password">
+        </div>
+
+      <div class="btn">
+    <a href="dashboard.html" class="login-btn">Login</a>
+</div>
+
+        <div class="links">
+            <p><a href="forget.html">Forgot Password?</a></p>
+            <p>Don't have account <a href="signup.html" class="signup">Sign Up</a></p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

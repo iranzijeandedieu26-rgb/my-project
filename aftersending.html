@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brain Boost - Reset Password</title>
+    <style>
+        /* General Reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #c5c1df;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 450px;
+        }
+
+        /* Logo Area */
+        .logo-box {
+            background: white;
+            width: 100px;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+
+        .logo-box img {
+            width: 100%;
+            display: block;
+        }
+
+        /* Headers */
+        h1 {
+            color: #444;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        p.subtitle {
+            color: #555;
+            margin-bottom: 25px;
+            font-size: 0.95rem;
+        }
+
+        /* Form Styling */
+        .input-group {
+            position: relative;
+            margin-bottom: 15px;
+        }
+
+        .input-group i {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.2rem;
+            color: #333;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 15px 15px 15px 50px;
+            border: 2px solid #a8a4c3;
+            font-size: 1rem;
+            color: #333;
+            font-weight: 600;
+        }
+
+        /* Submit Button */
+        .btn-update {
+            width: 100%;
+            padding: 15px;
+            background-color: #4361ee;
+            color: white;
+            border: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: background 0.3s;
+        }
+
+        .btn-update:hover {
+            background-color: #3149c7;
+        }
+
+        /* Requirements List */
+        .requirements {
+            margin-top: 20px;
+            background: rgba(255, 255, 255, 0.3);
+            padding: 15px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            color: #444;
+        }
+
+        .requirements ul {
+            list-style: none;
+            margin-top: 5px;
+        }
+
+        .requirements li {
+            margin-bottom: 3px;
+        }
+
+        .requirements li i {
+            margin-right: 5px;
+            color: #4361ee;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo-box">
+            <img src="https://via.placeholder.com/100x80?text=LOGO" alt="Brain Boost Logo">
+        </div>
+
+        <h1>Create New Password</h1>
+        <p class="subtitle">Your new password must be different from previous used passwords.</p>
+
+        <form>
+            <div class="input-group">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" placeholder="New Password" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-circle-check"></i>
+                <input type="password" placeholder="Confirm New Password" required>
+            </div>
+
+            <button type="submit" class="btn-update"><a href="login.html">Reset Password</a></button>
+        </form>
+
+        <div class="requirements">
+            <strong>Password must contain:</strong>
+            <ul>
+                <li><i class="fa-solid fa-check"></i> At least 8 characters</li>
+                <li><i class="fa-solid fa-check"></i> At least one uppercase letter</li>
+                <li><i class="fa-solid fa-check"></i> At least one number or symbol</li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>

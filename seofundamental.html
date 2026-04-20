@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brain Boost - SEO Quiz</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #3b2a70; /* Deep purple background */
+            color: white;
+            min-height: 100vh;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Container for PC screen optimization */
+        .quiz-container {
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        /* Top Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 50px;
+        }
+
+        .logo-wrapper {
+            background: white;
+            padding: 10px;
+            border-radius: 4px;
+            width: 130px;
+            text-align: center;
+        }
+
+        .logo-text {
+            color: #d35400;
+            font-weight: bold;
+            font-size: 0.85rem;
+            line-height: 1.2;
+        }
+
+        .exit-quiz {
+            color: #9ea7ad;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: color 0.3s;
+        }
+
+        .exit-quiz:hover {
+            color: #ff4757;
+        }
+
+        /* Quiz Header */
+        .quiz-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .quiz-title {
+            color: #90be6d; /* Green heading as per image */
+            font-size: 2.3rem;
+            margin-bottom: 10px;
+        }
+
+        /* Question Box */
+        .question-box {
+            padding-left: 10px;
+        }
+
+        .question-text {
+            font-size: 1.7rem;
+            color: #aeb6bf; /* Muted light grey/blue */
+            margin-bottom: 40px;
+            font-weight: 600;
+            border: 1px solid #5c67f2; /* Optional border seen in image highlight */
+            display: inline-block;
+            padding: 5px 15px;
+        }
+
+        /* Radio Selection List */
+        .options-group {
+            list-style: none;
+            margin-bottom: 50px;
+        }
+
+        .option-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            cursor: pointer;
+        }
+
+        /* Custom Radio Circle */
+        .radio-dot {
+            width: 26px;
+            height: 26px;
+            background-color: white;
+            border-radius: 50%;
+            margin-right: 25px;
+            flex-shrink: 0;
+        }
+
+        .label-text {
+            font-size: 1.5rem;
+            color: #aeb6bf;
+            font-weight: 500;
+        }
+
+        .option-row:hover .label-text {
+            color: white;
+        }
+
+        /* Submit Action */
+        .btn-submit {
+            background-color: #3498db; /* Blue button */
+            color: white;
+            border: none;
+            padding: 18px 50px;
+            font-size: 1.6rem;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .btn-submit:hover {
+            background-color: #2980b9;
+            transform: scale(1.02);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="quiz-container">
+        <header>
+            <div class="logo-wrapper">
+                <div class="logo-text">BRAIN BOOST</div>
+                <div style="color: #333; font-size: 0.55rem; text-transform: uppercase;">Learn • Grow • Succeed</div>
+            </div>
+            <a href="quizzes.html" class="exit-quiz">&lt;&lt; Exit Quize</a>
+        </header>
+
+        <main class="question-box">
+            <div class="quiz-header">
+                <h1 class="quiz-title">SEO Fundamental Quize</h1>
+            </div>
+
+            <p class="question-text">1.What SEO stands for ?</p>
+
+            <div class="options-group">
+                <div class="option-row">
+                    <span class="radio-dot"></span>
+                    <span class="label-text">Search Engine Operation</span>
+                </div>
+                <div class="option-row">
+                    <span class="radio-dot"></span>
+                    <span class="label-text">Search Engine Optimization</span>
+                </div>
+                <div class="option-row">
+                    <span class="radio-dot"></span>
+                    <span class="label-text">Site Engine Optimization</span>
+                </div>
+                <div class="option-row">
+                    <span class="radio-dot"></span>
+                    <span class="label-text">Search Easy Option</span>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-submit">Submit Answer</button>
+        </main>
+    </div>
+
+</body>
+</html>

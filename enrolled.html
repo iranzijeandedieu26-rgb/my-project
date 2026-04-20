@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brain Boost - My Courses</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #3b2a70; /* Main purple background */
+            color: white;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Header Section */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            max-width: 1200px;
+            margin: 0 auto 40px auto;
+        }
+
+        .logo-container {
+            background: white;
+            padding: 10px;
+            border-radius: 5px;
+            width: 150px;
+            text-align: center;
+        }
+
+        .logo-placeholder {
+            color: #d35400;
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+        }
+
+        .header-right {
+            text-align: right;
+        }
+
+        .back-link {
+            color: #2ecc71;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        .stats-bar {
+            display: flex;
+            align-items: center;
+            background-color: #e74c3c;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .stats-icon {
+            background: white;
+            padding: 10px 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .stats-text {
+            padding: 10px 20px;
+            font-size: 1.5rem;
+            font-weight: 500;
+        }
+
+        /* Title */
+        .page-title {
+            color: #e056fd;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Courses Grid */
+        .courses-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .course-card {
+            width: 300px;
+            text-align: center;
+        }
+
+        .course-title {
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .image-box {
+            background: white;
+            width: 100%;
+            height: 200px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 2px;
+        }
+
+        .image-box img {
+            max-width: 80%;
+            max-height: 80%;
+        }
+
+        .lesson-count {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        /* Progress Bar */
+        .progress-container {
+            background: white;
+            border-radius: 20px;
+            height: 25px;
+            width: 80%;
+            margin: 0 auto 20px auto;
+            padding: 3px;
+            border: 2px solid #555;
+        }
+
+        .progress-fill {
+            height: 100%;
+            border-radius: 20px;
+            background: linear-gradient(to right, #7f8c8d, #2c3e50);
+            width: 70%; /* Example progress */
+        }
+
+        /* Button */
+        .continue-btn {
+            background-color: #0000cd;
+            color: white;
+            border: none;
+            padding: 10px 0;
+            width: 100%;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: background 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .continue-btn:hover {
+            background-color: #0000ff;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <div class="logo-placeholder">BRAIN BOOST</div>
+            <small style="color: #333; font-size: 0.6rem;">Learn • Grow • Succeed</small>
+        </div>
+        <div class="header-right">
+            <a href="dashboard.html" class="back-link">&lt;&lt; Back</a>
+            <div class="stats-bar">
+                <div class="stats-icon">
+                    <img src="https://img.icons8.com/ios/50/000000/open-book.png" width="30" alt="book">
+                </div>
+                <div class="stats-text">3 Courses Enrolled</div>
+            </div>
+        </div>
+    </header>
+
+    <h1 class="page-title">My courses</h1>
+
+    <main class="courses-container">
+        <div class="course-card">
+            <h2 class="course-title">Web Design Basics</h2>
+            <div class="image-box">
+                <img src="https://img.icons8.com/clouds/100/000000/code.png" alt="Web Design">
+            </div>
+            <p class="lesson-count">12 Lessons</p>
+            <div class="progress-container">
+                <div class="progress-fill" style="width: 85%;"></div>
+            </div>
+            <a href="webdesignlessons.html" class="continue-btn">Continue &nbsp; ></a>
+        </div>
+
+        <div class="course-card">
+            <h2 class="course-title">Digital Marketing</h2>
+            <div class="image-box">
+                <img src="https://img.icons8.com/clouds/100/000000/bullhorn.png" alt="Digital Marketing">
+            </div>
+            <p class="lesson-count">10 Lessons</p>
+            <div class="progress-container">
+                <div class="progress-fill" style="width: 40%;"></div>
+            </div>
+            <a href="digitalmarketing.html" class="continue-btn">Continue &nbsp; ></a>
+        </div>
+
+        <div class="course-card">
+            <h2 class="course-title">Data Sciences</h2>
+            <div class="image-box">
+                <img src="https://img.icons8.com/clouds/100/000000/atom.png" alt="Data Science">
+            </div>
+            <p class="lesson-count">8 Lessons</p>
+            <div class="progress-container">
+                <div class="progress-fill" style="width: 60%;"></div>
+            </div>
+            <a href="datascience.html" class="continue-btn">Continue &nbsp; ></a>
+        </div>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Design Basics - Lessons</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #3b2a70; /* Deep purple background */
+            color: #bdc3c7; /* Light grey text for lessons */
+            min-height: 100vh;
+            padding: 40px;
+        }
+
+        /* Container for PC screen optimization */
+        .page-wrapper {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* Header Section */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo-box {
+            background: white;
+            padding: 8px;
+            border-radius: 4px;
+            width: 100px;
+            text-align: center;
+        }
+
+        .logo-box img {
+            width: 100%;
+            display: block;
+        }
+
+        /* Course Info Badge */
+        .course-badge {
+            background-color: #5c67f2; /* Lighter purple/blue badge */
+            display: flex;
+            align-items: center;
+            padding: 10px 25px;
+            border-radius: 4px;
+            gap: 15px;
+            color: #1a1a1a; /* Dark text for the badge */
+        }
+
+        .course-icon-circle {
+            width: 60px;
+            height: 60px;
+            background: #2c3e50;
+            border: 2px solid white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .course-text h2 {
+            font-size: 1.4rem;
+            font-weight: bold;
+        }
+
+        .course-text p {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        /* Back Link */
+        .back-dashboard {
+            color: #95a5a6;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: color 0.3s;
+        }
+
+        .back-dashboard:hover {
+            color: white;
+        }
+
+        /* Lesson List Section */
+        .lesson-list {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .lesson-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 18px;
+            font-size: 1.5rem;
+            font-weight: 500;
+        }
+
+        /* Custom Checkbox */
+        .checkbox-rect {
+            width: 25px;
+            height: 25px;
+            background: white;
+            margin-right: 20px;
+            border-radius: 2px;
+            flex-shrink: 0;
+            cursor: pointer;
+        }
+
+        .lesson-title {
+            cursor: pointer;
+        }
+
+        .lesson-item:hover .lesson-title {
+            color: white;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <header>
+            <div class="header-left">
+                <div class="logo-box">
+                    <div style="color:#d35400; font-weight:bold; font-size:0.7rem;">BRAIN BOOST</div>
+                </div>
+
+                <div class="course-badge">
+                    <div class="course-icon-circle">
+                        <svg width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                    </div>
+                    <div class="course-text">
+                        <h2>Web Design Basics</h2>
+                        <p>12 Lessons</p>
+                    </div>
+                </div>
+            </div>
+
+            <a href="enrolled.html" class="back-dashboard">&lt;&lt; Back to Dashboard</a>
+        </header>
+
+        <main>
+            <ul class="lesson-list">
+                <li class="lesson-item"><div class="checkbox-rect"></div><span class="lesson-title">Introduction To web design</span></li>
+                <li class="lesson-item"><div class="checkbox-rect"></div><span class="lesson-title">Understanding HTML</span></li>
+                <li class="lesson-item"><div class="checkbox-rect"></div><span class="lesson-title">CSS Basics</span></li>
+                <li class="lesson-item"><div class="checkbox-rect"></div><span class="lesson-title">Introduction to Javascript</span></li>
+                <li class="lesson-item"><div class="checkbox-rect"></div><span class="lesson-title">Introduction Teb design</span></li>
+                <li class="lesson-item"><div class="checkbox-rect"></div><span class="lesson-title">Working with Fonts and Colors</span></li>
+                <li class="lesson-item"><div class="checkbox-rect"></div><span class="lesson-title">Creating Layout with CSS Grid</span></li>
+                <li class="lesson-item"><div class="checkbox-rect"></div><span class="lesson-title">Using Flexbox for Layout</span></li>
+                <li class="lesson-item"><div class="checkbox-rect"></div><span class="lesson-title">Adding Multimedia</span></li>
+                <li class="lesson-item"><div class="checkbox-rect"></div><span class="lesson-title">Forms and User Input</span></li>
+                <li class="lesson-item"><div class="checkbox-rect"></div><span class="lesson-title">SEO Basics</span></li>
+                <li class="lesson-item"><div class="checkbox-rect"></div><span class="lesson-title">Final Project</span></li>
+            </ul>
+        </main>
+    </div>
+
+</body>
+</html>

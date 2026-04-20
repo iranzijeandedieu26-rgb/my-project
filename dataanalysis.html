@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brain Boost - Data Analysis Test</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #3b2a70; /* Deep purple background */
+            color: white;
+            min-height: 100vh;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Container for PC screen optimization */
+        .quiz-wrapper {
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        /* Header Section */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 60px;
+        }
+
+        .logo-box {
+            background: white;
+            padding: 10px;
+            border-radius: 4px;
+            width: 120px;
+            text-align: center;
+        }
+
+        .logo-text {
+            color: #d35400;
+            font-weight: bold;
+            font-size: 0.8rem;
+            line-height: 1.2;
+        }
+
+        .exit-link {
+            color: #9ea7ad;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: color 0.3s;
+        }
+
+        .exit-link:hover {
+            color: #ff4757;
+        }
+
+        /* Quiz Content */
+        .quiz-title {
+            color: #90be6d; /* Light green title for Data Analysis */
+            font-size: 2.2rem;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        .question-container {
+            padding-left: 20px;
+        }
+
+        .question-text {
+            font-size: 1.5rem;
+            color: white; 
+            margin-bottom: 35px;
+            font-weight: 600;
+        }
+
+        /* Radio Options */
+        .options-list {
+            list-style: none;
+            margin-bottom: 50px;
+        }
+
+        .option-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            cursor: pointer;
+        }
+
+        /* White Circle for Radio Button */
+        .radio-circle {
+            width: 24px;
+            height: 24px;
+            background-color: white;
+            border-radius: 50%;
+            margin-right: 20px;
+            display: inline-block;
+            flex-shrink: 0;
+        }
+
+        .option-label {
+            font-size: 1.4rem;
+            color: white;
+            font-weight: 500;
+        }
+
+        .option-item:hover .option-label {
+            opacity: 0.8;
+        }
+
+        /* Submit Button */
+        .submit-btn {
+            background-color: #3498db; /* Same blue button as previous screens */
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.6rem;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .submit-btn:hover {
+            background-color: #2980b9;
+            transform: translateY(-2px);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="quiz-wrapper">
+        <header>
+            <div class="logo-box">
+                <div class="logo-text">BRAIN BOOST</div>
+                <div style="color: #333; font-size: 0.5rem; text-transform: uppercase;">Learn • Grow • Succeed</div>
+            </div>
+            <a href="quizzes.html" class="exit-link">&lt;&lt; Exit Quize</a>
+        </header>
+
+        <main class="question-container">
+            <h1 class="quiz-title">Data Analysis Test</h1>
+
+            <p class="question-text">1. What is a pie chart primarily used to show</p>
+
+            <div class="options-list">
+                <div class="option-item">
+                    <span class="radio-circle"></span>
+                    <span class="option-label">Trends over time</span>
+                </div>
+                <div class="option-item">
+                    <span class="radio-circle"></span>
+                    <span class="option-label">Propositions of a whole</span>
+                </div>
+                <div class="option-item">
+                    <span class="radio-circle"></span>
+                    <span class="option-label">Data distribution over categories</span>
+                </div>
+                <div class="option-item">
+                    <span class="radio-circle"></span>
+                    <span class="option-label">Frequency of a variable</span>
+                </div>
+            </div>
+
+            <button type="button" class="submit-btn">Submit Answer</button>
+        </main>
+    </div>
+
+</body>
+</html>

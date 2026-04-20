@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brain Boost - Sign Up</title>
+    <style>
+        /* General Reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #c5c1df; /* Light purple background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .signup-container {
+            width: 100%;
+            max-width: 450px; /* Fixed width for PC screens */
+            text-align: left;
+        }
+
+        /* Logo Area */
+        .logo-box {
+            background: white;
+            width: 100px;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+
+        .logo-box img {
+            width: 100%;
+            display: block;
+        }
+
+        /* Headers */
+        h1 {
+            color: #444;
+            font-size: 2.2rem;
+            margin-bottom: 5px;
+        }
+
+        p.subtitle {
+            color: #666;
+            margin-bottom: 25px;
+            font-size: 0.95rem;
+        }
+
+        /* Form Styling */
+        .input-group {
+            position: relative;
+            margin-bottom: 15px;
+        }
+
+        .input-group i {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.2rem;
+            color: #333;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 15px 15px 15px 50px; /* Space for the icon */
+            border: 2px solid #a8a4c3;
+            font-size: 1rem;
+            color: #333;
+            font-weight: 600;
+        }
+
+        .input-group input::placeholder {
+            color: #666;
+        }
+
+        /* Sign Up Button */
+        .btn-signup {
+            width: 100%;
+            padding: 15px;
+            background-color: #4361ee;
+            color: white;
+            border: none;
+            font-size: 1.4rem;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 5px;
+            transition: background 0.3s;
+        }
+
+        .btn-signup:hover {
+            background-color: #3149c7;
+        }
+
+        /* Footer Links */
+        .footer-text {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #444;
+            font-weight: 500;
+        }
+
+        .footer-text a {
+            color: #4d0099;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .login-text {
+            margin-top: 15px;
+            text-align: center;
+            font-weight: 500;
+            color: #444;
+        }
+
+        .login-text a {
+            color: #2b00ff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="signup-container">
+        <div class="logo-box">
+            <img src="https://via.placeholder.com/100x80?text=LOGO" alt="Brain Boost Logo">
+        </div>
+
+        <h1>Sign Up</h1>
+        <p class="subtitle">Create your account. It's free Only takes a minute</p>
+
+        <form>
+            <div class="input-group">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" placeholder="Full Names" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" placeholder="Email" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" placeholder="Password" required>
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" placeholder="Confirm Password" required>
+            </div>
+
+            <button type="submit" class="btn-signup"><a href="login.html">Sign Up</a></button>
+        </form>
+
+        <div class="footer-text">
+            By signing up. you agree to our <a href="#">Terms</a> of <a href="#">Services</a> and <a href="#">Policy</a>
+        </div>
+
+        <div class="login-text">
+            Already have an account <a href="login.html">Login</a>
+        </div>
+    </div>
+
+</body>
+</html>

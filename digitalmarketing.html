@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Marketing - Lessons</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #3b2a70; /* Deep purple background */
+            color: #9ea7ad; /* Muted grey for lesson text */
+            min-height: 100vh;
+            padding: 40px;
+        }
+
+        /* PC optimization wrapper */
+        .page-container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* Header Layout */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 50px;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-box {
+            background: white;
+            padding: 10px;
+            border-radius: 4px;
+            width: 110px;
+            text-align: center;
+        }
+
+        .logo-placeholder {
+            color: #d35400;
+            font-weight: bold;
+            font-size: 0.75rem;
+            line-height: 1;
+        }
+
+        /* Course Info Badge */
+        .course-badge {
+            background-color: #5c67f2; /* Light blue/purple badge */
+            display: flex;
+            align-items: center;
+            padding: 8px 25px;
+            border-radius: 4px;
+            gap: 15px;
+            color: #1a1a1a; /* Darker text for readability */
+        }
+
+        .course-img-box {
+            width: 55px;
+            height: 55px;
+            background: white;
+            border: 1px solid #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .course-details h2 {
+            font-size: 1.4rem;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .course-details p {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        /* Back Navigation */
+        .back-nav {
+            color: #aeb6bf;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.3rem;
+            transition: color 0.2s;
+        }
+
+        .back-nav:hover {
+            color: white;
+        }
+
+        /* Lesson List Styling */
+        .lesson-list {
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        .lesson-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 22px;
+            font-size: 1.6rem;
+            font-weight: 500;
+        }
+
+        /* Custom Checkbox Square */
+        .check-square {
+            width: 28px;
+            height: 28px;
+            background-color: white;
+            margin-right: 25px;
+            border-radius: 2px;
+            flex-shrink: 0;
+        }
+
+        .lesson-name {
+            cursor: pointer;
+        }
+
+        .lesson-row:hover .lesson-name {
+            color: white;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="page-container">
+        <header>
+            <div class="header-left">
+                <div class="logo-box">
+                    <div class="logo-placeholder">BRAIN BOOST</div>
+                </div>
+
+                <div class="course-badge">
+                    <div class="course-img-box">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#e67e22" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <div class="course-details">
+                        <h2>Digital Marketing</h2>
+                        <p>10 Lessons</p>
+                    </div>
+                </div>
+            </div>
+
+            <a href="enrolled.html" class="back-nav">&lt;&lt; Back to Dashboard</a>
+        </header>
+
+        <main>
+            <ul class="lesson-list">
+                <li class="lesson-row"><div class="check-square"></div><span class="lesson-name">Introduction to Digital Marketing</span></li>
+                <li class="lesson-row"><div class="check-square"></div><span class="lesson-name">SEO Essentials</span></li>
+                <li class="lesson-row"><div class="check-square"></div><span class="lesson-name">Content Marketing Strategies</span></li>
+                <li class="lesson-row"><div class="check-square"></div><span class="lesson-name">Email Marketing Basics</span></li>
+                <li class="lesson-row"><div class="check-square"></div><span class="lesson-name">Google Ads & PPC</span></li>
+                <li class="lesson-row"><div class="check-square"></div><span class="lesson-name">Social media Advertising</span></li>
+                <li class="lesson-row"><div class="check-square"></div><span class="lesson-name">Influencer Marketing</span></li>
+                <li class="lesson-row"><div class="check-square"></div><span class="lesson-name">Video Marketing Tips</span></li>
+                <li class="lesson-row"><div class="check-square"></div><span class="lesson-name">Marketing Plan Project</span></li>
+            </ul>
+        </main>
+    </div>
+
+</body>
+</html>

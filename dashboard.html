@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - Brain Boost</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #3d3663;
+    color: white;
+}
+
+/* Top Section */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo img {
+    width: 150px;
+}
+
+/* Search */
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    padding: 8px;
+    border: none;
+    outline: none;
+}
+
+.search-box button {
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Progress */
+.progress {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.progress-circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: conic-gradient(#4fc3f7 0% 70%, #ccc 70% 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: black;
+    background-color: white;
+}
+
+/* Navigation */
+.nav {
+    background-color: #5a4d6d;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+    margin: 20px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Courses */
+.section {
+    padding: 20px 40px;
+}
+
+.courses {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.course {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.course img {
+    width: 70px;
+    border-radius: 5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .courses {
+        flex-direction: column;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+    <div class="logo">
+        <img src="brainboost.jpg" alt="Logo">
+    </div>
+
+    <div class="search-box">
+        <button>Search</button>
+        <input type="text">
+    </div>
+
+    <div class="progress">
+        <span>Your Progress</span>
+        <div class="progress-circle">70%</div>
+    </div>
+</div>
+
+<!-- Navigation -->
+<div class="nav">
+    <a href="enrolled.html">Courses</a>
+    <a href="quizzes.html">Quizzes</a>
+    <a href="assignment.html">Assignments</a>
+    <a href="login.html">Logout</a>
+</div>
+
+<!-- Courses Section -->
+<div class="section">
+    <h3>Recommended Courses</h3>
+
+    <div class="courses">
+        <div class="course">
+            <div>
+                <p>Web design basics</p>
+                <p>12 courses</p>
+            </div>
+            <img src="web.png" alt="">
+        </div>
+
+        <div class="course">
+            <div>
+                <p>Data science 101</p>
+                <p>10 Lessons</p>
+            </div>
+            <img src="data.png" alt="">
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

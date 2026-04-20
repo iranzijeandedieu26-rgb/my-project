@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brain Boost - Forgot Password</title>
+    <style>
+        /* General Reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #c5c1df; /* Light purple background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 450px;
+            text-align: left;
+        }
+
+        /* Logo Area */
+        .logo-box {
+            background: white;
+            width: 100px;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+
+        .logo-box img {
+            width: 100%;
+            display: block;
+        }
+
+        /* Headers */
+        h1 {
+            color: #444;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        p.subtitle {
+            color: #555;
+            margin-bottom: 25px;
+            font-size: 0.95rem;
+            line-height: 1.4;
+        }
+
+        /* Form Styling */
+        .input-group {
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+        .input-group i {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.2rem;
+            color: #333;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 15px 15px 15px 50px;
+            border: 2px solid #a8a4c3;
+            font-size: 1rem;
+            color: #333;
+            font-weight: 600;
+        }
+
+        /* Submit Button */
+        .btn-reset {
+            width: 100%;
+            padding: 15px;
+            background-color: #4361ee;
+            color: white;
+            border: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .btn-reset:hover {
+            background-color: #3149c7;
+        }
+
+        /* Back to Login Link */
+        .back-link {
+            margin-top: 25px;
+            text-align: center;
+            font-weight: 500;
+            color: #444;
+        }
+
+        .back-link a {
+            color: #2b00ff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .back-link i {
+            margin-right: 5px;
+            font-size: 0.9rem;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo-box">
+            <img src="https://via.placeholder.com/100x80?text=LOGO" alt="Brain Boost Logo">
+        </div>
+
+        <h1>Forgot Password?</h1>
+        <p class="subtitle">Enter the email address associated with your account and we'll send you a link to reset your password.</p>
+
+        <form>
+            <div class="input-group">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+               
+            <button type="submit" class="btn-reset"><a href="aftersending.html">Send Reset Link</a></button>
+        </form>
+
+        <div class="back-link">
+            <a href="#"><i class="fa-solid fa-arrow-left"></i> Back to Login</a>
+        </div>
+    </div>
+
+</body>
+</html>
